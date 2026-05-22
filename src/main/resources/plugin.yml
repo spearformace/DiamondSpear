@@ -1,0 +1,7 @@
+
+name: DiamondSpear
+version: 1.0
+main: com.demongod.diamondspear.DiamondSpearPlugin
+api-version: '1.20'
+author: ChatGPT
+description: Vanilla-style Diamond Spear plugin for Minecraft 1.20.1 - 1.21.1
